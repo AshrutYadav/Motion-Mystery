@@ -28,7 +28,22 @@ export const WelcomeScreen: React.FC = () => {
       style={{ display: 'flex', flexDirection: 'column', gap: 18, paddingTop: 12 }}
     >
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-        <span className="label-uppercase">Motion Mystery</span>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+          <img
+            src="/logo.png"
+            alt="Motion Mystery logo"
+            style={{
+              width: 30,
+              height: 30,
+              borderRadius: 8,
+              objectFit: 'cover',
+              border: '1px solid var(--border-subtle)',
+            }}
+          />
+          <span className="label-uppercase" style={{ color: 'var(--text-main)', fontSize: 12 }}>
+            Motion Mystery
+          </span>
+        </div>
         <span
           style={{
             fontSize: 11,

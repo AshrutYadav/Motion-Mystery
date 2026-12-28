@@ -1,6 +1,6 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
-import { ArrowLeft, Search } from 'lucide-react';
+import { ArrowLeft } from 'lucide-react';
 
 interface TopBarProps {
   title?: string;
@@ -32,26 +32,22 @@ export const TopBar: React.FC<TopBarProps> = ({ title, backTo, rightSlot }) => {
         </button>
       ) : (
         <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-          <div
+          <img
+            src="/logo.png"
+            alt="Motion Mystery logo"
             style={{
-              width: 28,
-              height: 28,
+              width: 30,
+              height: 30,
               borderRadius: 8,
-              backgroundColor: 'rgba(183, 255, 0, 0.14)',
-              border: '1px solid rgba(183, 255, 0, 0.35)',
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              color: 'var(--accent)',
+              objectFit: 'cover',
+              border: '1px solid var(--border-subtle)',
             }}
-          >
-            <Search size={15} strokeWidth={2.5} />
-          </div>
+          />
           <span
             style={{
-              fontSize: 13,
+              fontSize: 12.5,
               fontWeight: 800,
-              letterSpacing: '0.1em',
+              letterSpacing: '0.09em',
               textTransform: 'uppercase',
               color: 'var(--text-main)',
             }}
