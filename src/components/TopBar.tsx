@@ -31,29 +31,40 @@ export const TopBar: React.FC<TopBarProps> = ({ title, backTo, rightSlot }) => {
           <span>{title || 'Back'}</span>
         </button>
       ) : (
-        <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 9 }}>
           <img
-            src="/logo.png"
+            src="/favicon.png?v=3"
             alt="Motion Mystery logo"
             style={{
-              width: 30,
-              height: 30,
+              width: 32,
+              height: 32,
               borderRadius: 8,
               objectFit: 'cover',
-              border: '1px solid var(--border-subtle)',
             }}
           />
-          <span
-            style={{
-              fontSize: 12.5,
-              fontWeight: 800,
-              letterSpacing: '0.09em',
-              textTransform: 'uppercase',
-              color: 'var(--text-main)',
-            }}
-          >
-            Motion Mystery
-          </span>
+          <div style={{ display: 'flex', flexDirection: 'column', lineHeight: 1.15 }}>
+            <span
+              style={{
+                fontSize: 12.5,
+                fontWeight: 800,
+                letterSpacing: '0.09em',
+                textTransform: 'uppercase',
+                color: 'var(--text-main)',
+              }}
+            >
+              Motion Mystery
+            </span>
+            <span
+              style={{
+                fontSize: 10.5,
+                fontWeight: 500,
+                color: 'var(--text-secondary)',
+                marginTop: 1,
+              }}
+            >
+              Your Fitness Companion
+            </span>
+          </div>
         </div>
       )}
 
