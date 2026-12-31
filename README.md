@@ -122,3 +122,17 @@ Open the local URL printed in the terminal (e.g. `http://localhost:5173`).
 npm run build
 npm run preview
 ```
+
+
+
+
+
+
+
+## License & Commercial Use
+
+Copyright © 2026 Ashrut. **All Rights Reserved.**
+
+This code is viewable for reference only. You may not copy, modify,
+redistribute, or use this software in any project without a signed
+commercial license. For licensing requests, email 'ashrutyadav7@gmail.com'
